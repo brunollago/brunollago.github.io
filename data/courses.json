@@ -1,0 +1,236 @@
+{
+  "semester": "2026/02",
+  "institution": {
+    "pt": "UFCIRJ — Campus Petrópolis (antigo CEFET/RJ)",
+    "en": "UFCIRJ — Petrópolis Campus (formerly CEFET/RJ)"
+  },
+  "courses": [
+    {
+      "id": "ondulatoria",
+      "accent": "#0284c7",
+      "title": {
+        "pt": "Ondulatória e Física Moderna",
+        "en": "Waves and Modern Physics"
+      },
+      "level": {
+        "pt": "Licenciatura em Física",
+        "en": "Undergraduate • Physics"
+      },
+      "shortDesc": {
+        "pt": "Oscilações, ondas mecânicas e eletromagnéticas, óptica física, relatividade restrita e introdução à física quântica.",
+        "en": "Oscillations, mechanical and electromagnetic waves, physical optics, special relativity, and introduction to quantum physics."
+      },
+      "sheetId": "1V6EI2elX8pdArj_kqntEMTNp7nh6uSGiGYJXo_ApgII",
+      "bibliography": {
+        "basic": [
+          {
+            "authors": "YOUNG, H. D.; FREEDMAN, R. A.",
+            "title": "Sears and Zemansky física II",
+            "details": "termodinâmica e ondas. 14. ed. São Paulo: Pearson, 2015. E-book.",
+            "url": "https://plataforma.bvirtual.com.br",
+            "urlLabel": "plataforma.bvirtual.com.br",
+            "accessNote": {
+              "pt": "Acesso em: 02 ago 2026.",
+              "en": "Accessed: Aug 2, 2026."
+            }
+          },
+          {
+            "authors": "YOUNG, H. D.; FREEDMAN, R. A.",
+            "title": "Sears and Zemansky física III",
+            "details": "eletromagnetismo. 14. ed. São Paulo: Pearson, 2015. E-book.",
+            "url": "https://plataforma.bvirtual.com.br",
+            "urlLabel": "plataforma.bvirtual.com.br",
+            "accessNote": {
+              "pt": "Acesso em: 02 ago 2026.",
+              "en": "Accessed: Aug 2, 2026."
+            }
+          },
+          {
+            "authors": "YOUNG, H. D.; FREEDMAN, R. A.",
+            "title": "Sears and Zemansky física IV",
+            "details": "ótica e física moderna. 14. ed. São Paulo: Pearson, 2016. E-book.",
+            "url": "https://plataforma.bvirtual.com.br",
+            "urlLabel": "plataforma.bvirtual.com.br",
+            "accessNote": {
+              "pt": "Acesso em: 02 ago 2026.",
+              "en": "Accessed: Aug 2, 2026."
+            }
+          }
+        ],
+        "complementary": [
+          {
+            "authors": "HALLIDAY, David; RESNICK, Robert; WALKER, Jearl.",
+            "title": "Fundamentos de física, v.2",
+            "details": "gravitação, ondas e termodinâmica. 12.ed. Rio de Janeiro: Livros Técnicos e Científicos, 2023. xiv, 282 p. ISBN 9788521637233 (Broch.)."
+          },
+          {
+            "authors": "HALLIDAY, David; RESNICK, Robert; WALKER, Jearl.",
+            "title": "Fundamentos de física, v.4",
+            "details": "óptica e física moderna. 12.ed. Rio de Janeiro: Livros Técnicos e Científicos, 2023. xiv, 427p. ISBN 9788521637257 (Broch.)."
+          },
+          {
+            "authors": "NUSSENZVEIG, H. Moysés (Herch Moysés).",
+            "title": "Curso de física básica 2",
+            "details": "fluidos, oscilações e ondas, calor. 5.ed.rev.atual. São Paulo: Blucher, 2014. v. 2 . 375 p. ISBN 9788521207474 (Broch.)."
+          },
+          {
+            "authors": "NUSSENZVEIG, H. Moysés (Herch Moysés).",
+            "title": "Curso de física básica 4",
+            "details": "ótica, relatividade, física quântica. São Paulo: E. Blucher, 1998. vi, 437p. ISBN 978852120163X (broch.)."
+          },
+          {
+            "authors": "BARCELOS NETO, João.",
+            "title": "Mecânica newtoniana, lagrangiana e hamiltoniana",
+            "details": "2.ed. São Paulo: Livraria da Física, 2013. 475 p. ISBN 9788578611965 (Broch.)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cosmologia",
+      "accent": "#b67d26",
+      "title": {
+        "pt": "Introdução à Cosmologia",
+        "en": "Introduction to Cosmology"
+      },
+      "level": {
+        "pt": "Licenciatura em Física",
+        "en": "Undergraduate • Physics"
+      },
+      "shortDesc": {
+        "pt": "Expansão do universo, métrica FLRW, radiação cósmica de fundo, nucleossíntese primordial e modelo cosmológico padrão.",
+        "en": "Expansion of the universe, FLRW metric, cosmic microwave background, primordial nucleosynthesis, and the standard cosmological model."
+      },
+      "sheetId": "1WB7vORyVSe3ZFtykFvNFqs1hpiH7bDQjfD61EniB3ug",
+      "bibliography": {
+        "basic": [
+          {
+            "authors": "RYDEN, Barbara.",
+            "title": "Introduction to Cosmology",
+            "details": "2a ed. Cambridge: Cambridge University Press, 2016. ISBN 9781107154834."
+          },
+          {
+            "authors": "SOUZA, Ronaldo E. De.",
+            "title": "Introdução à Cosmologia",
+            "details": "São Paulo, SP: Edusp Livraria, 2021. ISBN 9788531417450."
+          },
+          {
+            "authors": "ZABOT, Alexandre; JÚNIOR, Marcos Amarante Garcia.",
+            "title": "Introdução à Cosmologia Moderna: Um Curso de Graduação",
+            "details": "São Paulo, SP: LF Editorial, 2023. ISBN 9786555633238."
+          }
+        ],
+        "complementary": [
+          {
+            "authors": "NOVELLO, Mario.",
+            "title": "Cosmologia: 4",
+            "details": "São Paulo, SP: LF Editorial, 2009. ISBN 9788578610760."
+          },
+          {
+            "authors": "NARLIKAR, Jayant Vishnu.",
+            "title": "Introduction to Cosmology",
+            "details": "Cambridge: Cambridge University Press, 2002. ISBN 9780521793766."
+          },
+          {
+            "authors": "COLES, Peter.",
+            "title": "Cosmology: A Very Short Introduction",
+            "details": "Oxford: Oxford University Press, USA, 2001. ISBN 9780192854162."
+          },
+          {
+            "authors": "HORVATH, Jorge E. et al.",
+            "title": "Cosmologia física: do micro ao macro cosmos e vice-versa",
+            "details": "São Paulo: LF Editorial, 2011. ISBN 9788588325678."
+          },
+          {
+            "authors": "LIDDLE, Andrew.",
+            "title": "An Introduction to Modern Cosmology",
+            "details": "Chichester, West Sussex: Wiley, 2015. ISBN 9781118502143."
+          }
+        ]
+      }
+    },
+    {
+      "id": "eq-dif",
+      "accent": "#13735d",
+      "title": {
+        "pt": "Eq. Dif. Aplicadas à Física",
+        "en": "Differential Equations Applied to Physics"
+      },
+      "level": {
+        "pt": "Licenciatura em Física",
+        "en": "Undergraduate • Physics"
+      },
+      "shortDesc": {
+        "pt": "Equações diferenciais ordinárias e parciais, séries de Fourier, problemas de valor de contorno e aplicações físicas.",
+        "en": "Ordinary and partial differential equations, Fourier series, boundary value problems, and applications in physics."
+      },
+      "sheetId": "19RoyfA4o3R8n1jbGJZ_dbtzT9Ou3gbjp1UX-sT_GFGI",
+      "bibliography": {
+        "basic": [
+          {
+            "authors": "ZILL, Dennis G.; CULLEN, Michael R.",
+            "title": "Equações diferenciais, v.1",
+            "details": "3.ed. São Paulo: Makron Books, c2001. ISBN 8534612919 (Broch.)."
+          },
+          {
+            "authors": "ZILL, Dennis G.; CULLEN, Michael R.",
+            "title": "Equações diferenciais, v.2",
+            "details": "3.ed. São Paulo: Makron Books, c2001. ISBN 8534611416 (Broch.)."
+          },
+          {
+            "authors": "BOYCE, William E.; DIPRIMA, Richard C.",
+            "title": "Equações diferenciais elementares e problemas de valores de contorno",
+            "details": "9.ed. Rio de Janeiro: Livros Técnicos e Científicos, c2010. xvi, 607 p. ISBN 9788521617563 (broch.)."
+          }
+        ],
+        "complementary": [
+          {
+            "authors": "BRONSON, Richard.",
+            "title": "Equações diferenciais",
+            "details": "Tradução de Fernando Henrique Silveira. Interpretação de Gabriel B. Costa. 3. ed Porto Alegre: Bookman, 2008. 400 p. ISBN 978-85-77801831."
+          },
+          {
+            "authors": "SILVEIRA, Fernando Henrique (trad.).",
+            "title": "Matemática avançada para engenharia",
+            "details": "3. ed. São Paulo: Artmed, 2006. 340 p. ISBN 9788577804009 (broch.)."
+          },
+          {
+            "authors": "ARFKEN, George B. (George Brown); WEBER, Hans-Jurgen.; HARRIS, Frank E.",
+            "title": "Física matemática",
+            "details": "métodos matemáticos para engenharia e física. 7. ed. Rio de Janeiro: Elsevier, 2017. xii, 900p. ISBN 9788535287349 (Broch.)."
+          },
+          {
+            "authors": "BUTKOV, Eugene.",
+            "title": "Física matemática",
+            "details": "Rio de Janeiro: LTC Ed., 1988. 725 p. ISBN 9788521611455."
+          }
+        ]
+      }
+    },
+    {
+      "id": "metodos-estatisticos",
+      "accent": "#7c3aed",
+      "title": {
+        "pt": "Métodos Estatísticos para Análise de Dados (PPGIO)",
+        "en": "Statistical Methods for Data Analysis (PPGIO)"
+      },
+      "level": {
+        "pt": "Pós-Graduação • PPGIO",
+        "en": "Graduate • PPGIO"
+      },
+      "shortDesc": {
+        "pt": "Fundamentos de probabilidade, inferência estatística, ajuste de modelos e análise exploratória aplicados a dados experimentais.",
+        "en": "Foundations of probability, statistical inference, model fitting, and exploratory analysis applied to experimental data."
+      },
+      "sheetId": "",
+      "bibliography": {
+        "basic": [],
+        "complementary": []
+      },
+      "note": {
+        "pt": "A ementa, o cronograma e os materiais desta disciplina de pós-graduação (PPGIO) são compartilhados diretamente com os discentes matriculados.",
+        "en": "The syllabus, schedule, and course materials for this graduate course (PPGIO) are shared directly with enrolled students."
+      }
+    }
+  ]
+}

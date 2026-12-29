@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página não encontrada — Prof. Bruno L. Lago</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body data-root="/" data-page="404">
+  <a class="skip-link" href="#main-content" data-i18n="skip.content">Ir para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="/" aria-label="Prof. Bruno L. Lago">
+        <span class="brand-mark" aria-hidden="true">BL</span>
+        <span class="brand-text">Bruno L. Lago</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="site-nav" id="site-nav" data-i18n-aria="nav.mainAria" aria-label="Navegação principal">
+          <a class="nav-link" href="/" data-i18n="nav.home">Início</a>
+          <a class="nav-link" href="/disciplinas/" data-i18n="nav.courses">Disciplinas</a>
+          <a class="nav-link" href="/cosmiart/">cosm<span class="ia">IA</span>rt</a>
+          <a class="nav-link" href="/links/" data-i18n="nav.links">Links Úteis</a>
+        </nav>
+
+        <div class="global-lang-toggle" role="group" data-i18n-aria="nav.langAria" aria-label="Idioma do site">
+          <button type="button" class="global-lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="global-lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-controls="site-nav" aria-expanded="false" data-i18n-aria="nav.menuAria" aria-label="Abrir menu de navegação">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="not-found">
+      <div class="container">
+        <div class="not-found-code">404</div>
+        <h1 class="not-found-title" data-i18n="notfound.title">Página não encontrada</h1>
+        <p class="not-found-desc" data-i18n="notfound.desc">
+          O endereço que você acessou não existe ou foi movido após a migração do site. Use um dos atalhos abaixo para voltar.
+        </p>
+        <div class="not-found-actions">
+          <a class="btn btn-primary" href="/" data-i18n="notfound.home">Ir para o Início</a>
+          <a class="btn btn-secondary" href="/disciplinas/" data-i18n="notfound.courses">Ver Disciplinas</a>
+          <a class="btn btn-ghost" href="/cosmiart/" data-i18n="notfound.cosmiart">Explorar cosmIArt</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong>Prof. Bruno L. Lago</strong> &bull;
+        <span data-i18n="footer.role">UFCIRJ — Campus Petrópolis</span>
+      </div>
+      <div class="footer-links">
+        <a href="http://lattes.cnpq.br/9008378635511457" target="_blank" rel="noopener noreferrer">Lattes</a>
+        <a href="mailto:bruno.lago@cefet-rj.br">bruno.lago@cefet-rj.br</a>
+        <a href="/cosmiart/">cosmIArt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/site.js"></script>
+</body>
+</html>

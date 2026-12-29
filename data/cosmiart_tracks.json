@@ -1,0 +1,162 @@
+{
+  "platforms": {
+    "spotifyArtistUrl": "https://open.spotify.com/artist/7ML5T6TQY32pS8YBGFJm0P",
+    "spotifyEmbedUrl": "https://open.spotify.com/embed/artist/7ML5T6TQY32pS8YBGFJm0P?utm_source=generator",
+    "youtubeChannelUrl": "https://www.youtube.com/@cosmIArt",
+    "youtubePlaylists": {
+      "pt": "PLM6SzCl7JZDA",
+      "en": "PLJmnwXRHX8zw"
+    },
+    "bandcampUrl": "https://cosmiart.bandcamp.com/",
+    "instagramUrl": "https://www.instagram.com/cosmiart.music/",
+    "emblemCdnUrl": "https://f4.bcbits.com/img/0048235816_10.jpg",
+    "emblemLocal": "assets/cosmiart/capa_cosmiart.jpg",
+    "bannerLocal": "assets/cosmiart/banner_cosmiart.jpg"
+  },
+  "tracks": [
+    {
+      "num": "01",
+      "accent": "#0284c7",
+      "cover": "https://f4.bcbits.com/img/a2778271174_16.jpg",
+      "title": {
+        "pt": "Cascata Cósmica",
+        "en": "Light Speed Shower"
+      },
+      "tag": {
+        "pt": "Raios Cósmicos • Chuveiros Atmosféricos",
+        "en": "Cosmic Rays • Air Showers"
+      },
+      "desc": {
+        "pt": "Um raio cósmico atinge a atmosfera terrestre e desencadeia uma cascata de bilhões de partículas viajando quase à velocidade da luz.",
+        "en": "A single cosmic ray strikes Earth's atmosphere, triggering a shower of billions of particles racing near the speed of light."
+      },
+      "quote": {
+        "pt": "\"Coincidência no tempo e no ar / Cascata cósmica, chuva sem fim...\"",
+        "en": "\"Precise coincidence of time / It requires a mountain climb...\""
+      },
+      "youtube": {
+        "pt": "https://www.youtube.com/watch?v=Nmcbp-BbYgc&list=PLM6SzCl7JZDA",
+        "en": "https://www.youtube.com/watch?v=h_FUL4Qrxu8&list=PLJmnwXRHX8zw"
+      },
+      "spotify": {
+        "pt": "https://open.spotify.com/track/1UUH1xQAIj4syyg6zhBHp5",
+        "en": "https://open.spotify.com/track/2FmUbdQtz6DEaJMfjonxr3"
+      },
+      "bandcampUrl": "https://cosmiart.bandcamp.com/album/light-speed-shower",
+      "bandcampAlbumId": "533053605",
+      "bandcampTrackId": {
+        "pt": "1594905035",
+        "en": "3671506872"
+      },
+      "bookletUrl": ""
+    },
+    {
+      "num": "02",
+      "accent": "#7c3aed",
+      "cover": "https://f4.bcbits.com/img/a3466426212_16.jpg",
+      "title": {
+        "pt": "Rádio Exilado",
+        "en": "Radio Outcast"
+      },
+      "tag": {
+        "pt": "Emissão de Rádio • Campo Geomagnético",
+        "en": "Radio Emission • Geomagnetic Field"
+      },
+      "desc": {
+        "pt": "Separados pelo campo magnético da Terra, elétrons e pósitrons se desviam em direções opostas e emitem pulsos de rádio captados por antenas no solo.",
+        "en": "Deflected by Earth's magnetic field, electrons and positrons split apart and broadcast coherent radio pulses detected by ground antennas."
+      },
+      "quote": {
+        "pt": "\"Mão magnética destroça, puxa pra escuridão! Onde o rádio exilado grita...\"",
+        "en": "\"Torn by the magnetic hand, pulled into the night! Where the radio rebel calls...\""
+      },
+      "youtube": {
+        "pt": "https://www.youtube.com/watch?v=oynkrgKbLHA&list=PLM6SzCl7JZDA",
+        "en": "https://www.youtube.com/watch?v=q2HrzJHloXE&list=PLJmnwXRHX8zw"
+      },
+      "spotify": {
+        "pt": "https://open.spotify.com/track/1CeZysCTvehzhVaVtN8ZbG",
+        "en": "https://open.spotify.com/track/7C5P8wDOLwwQTsTvPAxP2t"
+      },
+      "bandcampUrl": "https://cosmiart.bandcamp.com/album/radio-outcast",
+      "bandcampAlbumId": "1785401742",
+      "bandcampTrackId": {
+        "pt": "1402895045",
+        "en": "2368486447"
+      },
+      "bookletUrl": ""
+    },
+    {
+      "num": "03",
+      "accent": "#b4781c",
+      "cover": "https://f4.bcbits.com/img/a4171756791_16.jpg",
+      "title": {
+        "pt": "A Primeira Luz",
+        "en": "A Tale of Three Times"
+      },
+      "tag": {
+        "pt": "Cosmologia • CMB & Primeiras Estrelas",
+        "en": "Cosmology • CMB & First Stars"
+      },
+      "desc": {
+        "pt": "A história do universo contada em três tempos — do plasma primordial e da radiação cósmica de fundo ao acender das primeiras estrelas.",
+        "en": "Cosmic history told across three eras — from the primordial mist and cosmic microwave background to the dawn of the first stars."
+      },
+      "quote": {
+        "pt": "\"Veja o céu revelar a história em três tempos... Na sombra da primeira luz...\"",
+        "en": "\"See the sky unfold a tale of three times / From the cooling mist to the very edge of sight...\""
+      },
+      "youtube": {
+        "pt": "https://www.youtube.com/watch?v=ss8KB8OCkHk&list=PLM6SzCl7JZDA",
+        "en": "https://www.youtube.com/watch?v=3RUa0HZGVKs&list=PLJmnwXRHX8zw"
+      },
+      "spotify": {
+        "pt": "https://open.spotify.com/track/0z3eWDTCbgZzd7JAUBfQ6p",
+        "en": "https://open.spotify.com/track/5Qo8FSzMndXyHW0jBifykB"
+      },
+      "bandcampUrl": "https://cosmiart.bandcamp.com/album/a-tale-of-three-times",
+      "bandcampAlbumId": "1512195645",
+      "bandcampTrackId": {
+        "pt": "919443288",
+        "en": "3427853915"
+      },
+      "bookletUrl": ""
+    },
+    {
+      "num": "04",
+      "accent": "#d9531e",
+      "cover": "https://f4.bcbits.com/img/a1195900956_16.jpg",
+      "title": {
+        "pt": "A Dança Silenciosa",
+        "en": "The Silent Waltz"
+      },
+      "tag": {
+        "pt": "Supernova Tipo Ia • Expansão Cósmica",
+        "en": "Type Ia Supernova • Cosmic Expansion"
+      },
+      "desc": {
+        "pt": "Em quatro atos e dueto vocal, uma anã branca atinge o limite de Chandrasekhar e explode como vela padrão para mapear a expansão do cosmos.",
+        "en": "Across four acts and a vocal duet, a white dwarf reaches the Chandrasekhar limit and erupts as a standard candle mapping cosmic expansion."
+      },
+      "quote": {
+        "pt": "\"As grades caem, rui a prisão, clarão que rasga todo o céu! Vela padrão pelo vazio...\"",
+        "en": "\"The cage is gone, the prison breaks, a blinding flash across the sky! A standard flame within the void...\""
+      },
+      "youtube": {
+        "pt": "https://www.youtube.com/watch?v=brFvp91Q6p0&list=PLM6SzCl7JZDA",
+        "en": "https://www.youtube.com/watch?v=GvpgjORFR6I&list=PLJmnwXRHX8zw"
+      },
+      "spotify": {
+        "pt": "https://open.spotify.com/artist/7ML5T6TQY32pS8YBGFJm0P",
+        "en": "https://open.spotify.com/artist/7ML5T6TQY32pS8YBGFJm0P"
+      },
+      "bandcampUrl": "https://cosmiart.bandcamp.com/album/the-silent-waltz",
+      "bandcampAlbumId": "2523359982",
+      "bandcampTrackId": {
+        "pt": "1654219079",
+        "en": "235449102"
+      },
+      "bookletUrl": ""
+    }
+  ]
+}
