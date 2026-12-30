@@ -5,7 +5,9 @@
   "use strict";
 
   const STORAGE_KEY = "brunollago_lang";
+  const THEME_STORAGE_KEY = "brunollago_theme";
   const DEFAULT_LANG = "pt";
+  const DEFAULT_THEME = "light";
 
   const PAGE_TITLES = {
     home: {
@@ -39,6 +41,8 @@
       "nav.menuAria": "Abrir menu de navegação",
       "nav.langAria": "Idioma do site",
       "nav.mainAria": "Navegação principal",
+      "theme.toDark": "Ativar modo escuro",
+      "theme.toLight": "Ativar modo claro",
 
       "footer.role": "UFCIRJ — Campus Petrópolis",
       "footer.updated": "Última atualização em 29/12/2026",
@@ -148,6 +152,8 @@
       "nav.menuAria": "Toggle navigation menu",
       "nav.langAria": "Site language",
       "nav.mainAria": "Main navigation",
+      "theme.toDark": "Switch to dark mode",
+      "theme.toLight": "Switch to light mode",
 
       "footer.role": "UFCIRJ — Petrópolis Campus",
       "footer.updated": "Last updated on Dec 29, 2026",
@@ -288,7 +294,55 @@
     return DEFAULT_LANG;
   }
 
+  function detectInitialTheme() {
+    try {
+      const attr = document.documentElement.getAttribute("data-theme");
+      if (attr === "dark" || attr === "light") return attr;
+    } catch (_) {}
+
+    try {
+      const saved = (localStorage.getItem(THEME_STORAGE_KEY) || "").toLowerCase();
+      if (saved === "dark" || saved === "light") return saved;
+    } catch (_) {}
+
+    return DEFAULT_THEME;
+  }
+
   let currentLang = detectInitialLang();
+  let currentTheme = detectInitialTheme();
+
+  function updateThemeButton(theme, lang) {
+    const btn = document.getElementById("theme-toggle");
+    if (!btn) return;
+    const isDark = theme === "dark";
+    const label = t(isDark ? "theme.toLight" : "theme.toDark", lang);
+    btn.setAttribute("aria-pressed", isDark ? "true" : "false");
+    if (label) {
+      btn.setAttribute("aria-label", label);
+      btn.setAttribute("title", label);
+    }
+  }
+
+  function applyTheme(theme) {
+    if (theme === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+    } else {
+      document.documentElement.removeAttribute("data-theme");
+    }
+    updateThemeButton(theme, currentLang);
+  }
+
+  function setTheme(theme, options) {
+    const next = theme === "dark" ? "dark" : "light";
+    currentTheme = next;
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, next);
+    } catch (_) {}
+    applyTheme(next);
+    if (!options || !options.silent) {
+      document.dispatchEvent(new CustomEvent("site:themechange", { detail: { theme: next } }));
+    }
+  }
 
   function t(key, lang) {
     const l = lang || currentLang;
@@ -339,6 +393,8 @@
       btn.classList.toggle("active", active);
       btn.setAttribute("aria-pressed", active ? "true" : "false");
     });
+
+    updateThemeButton(currentTheme, lang);
   }
 
   function setLang(lang, options) {
@@ -397,13 +453,23 @@
       });
     });
 
+    const themeBtn = document.getElementById("theme-toggle");
+    if (themeBtn) {
+      themeBtn.addEventListener("click", function () {
+        setTheme(currentTheme === "dark" ? "light" : "dark");
+      });
+    }
+
     initMobileMenu();
+    applyTheme(currentTheme);
     applyTranslations(currentLang);
   }
 
   window.SiteCore = {
     getLang: function () { return currentLang; },
     setLang: setLang,
+    getTheme: function () { return currentTheme; },
+    setTheme: setTheme,
     resolvePath: resolvePath,
     escapeHtml: escapeHtml,
     t: t

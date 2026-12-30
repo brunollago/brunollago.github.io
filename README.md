@@ -20,7 +20,7 @@ Site pessoal e acadêmico bilíngue (**PT | EN**) de **Prof. Bruno L. Lago** (UF
 ├── 404.html                    # Página de erro
 ├── css/styles.css              # Tema Claro Editorial unificado
 ├── js/
-│   ├── site.js                 # Toggle global PT/EN (localStorage + ?lang=en) e menu mobile
+│   ├── site.js                 # Toggle global PT/EN, modo claro/escuro (localStorage) e menu mobile
 │   ├── cosmiart.js             # Carrega data/cosmiart_tracks.json dinamicamente
 │   └── courses.js              # Carrega data/courses.json dinamicamente
 ├── data/

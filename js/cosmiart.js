@@ -50,6 +50,12 @@
     return window.SiteCore ? window.SiteCore.getLang() : "pt";
   }
 
+  function getTheme() {
+    return window.SiteCore && typeof window.SiteCore.getTheme === "function"
+      ? window.SiteCore.getTheme()
+      : (document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light");
+  }
+
   function resolvePath(p) {
     return window.SiteCore ? window.SiteCore.resolvePath(p) : p;
   }
@@ -93,6 +99,8 @@
       spFrame.src = platforms.spotifyEmbedUrl;
     }
 
+    updateSpotifyTheme();
+
     if (platforms.youtubePlaylists) {
       const plPt = document.getElementById("yt-pl-pt");
       const plEn = document.getElementById("yt-pl-en");
@@ -102,6 +110,20 @@
       if (plEn && platforms.youtubePlaylists.en) {
         plEn.href = "https://www.youtube.com/playlist?list=" + encodeURIComponent(platforms.youtubePlaylists.en);
       }
+    }
+  }
+
+  function updateSpotifyTheme() {
+    if (!dataset || !dataset.platforms || !dataset.platforms.spotifyEmbedUrl) return;
+    const spFrame = document.getElementById("spotify-iframe");
+    if (!spFrame) return;
+    const base = dataset.platforms.spotifyEmbedUrl;
+    const isDark = getTheme() === "dark";
+    const targetSrc = isDark
+      ? base + (base.indexOf("?") === -1 ? "?" : "&") + "theme=0"
+      : base;
+    if (spFrame.getAttribute("src") !== targetSrc) {
+      spFrame.src = targetSrc;
     }
   }
 
@@ -145,11 +167,14 @@
 
     grid.innerHTML = tracks.map(function (track) {
       const isOpen = openBandcamp.has(track.num);
+      const isDark = getTheme() === "dark";
+      const bcBg = isDark ? "0f172a" : "ffffff";
+      const bcLink = isDark ? "2dd4bf" : "13735d";
       const bcTrackId = track.bandcampTrackId && track.bandcampTrackId[lang];
       const trackParam = bcTrackId ? "/track=" + encodeURIComponent(bcTrackId) : "";
       const bcSrc = "https://bandcamp.com/EmbeddedPlayer/album=" +
         encodeURIComponent(track.bandcampAlbumId) +
-        "/size=small/bgcol=ffffff/linkcol=13735d" +
+        "/size=small/bgcol=" + bcBg + "/linkcol=" + bcLink +
         trackParam +
         "/transparent=true/";
 
@@ -291,6 +316,14 @@
         updateYoutubePlaylist(lang);
         renderTracks();
         renderBooklets();
+      }
+    });
+
+    document.addEventListener("site:themechange", function () {
+      if (!dataset) return;
+      if (hasPage) {
+        updateSpotifyTheme();
+        renderTracks();
       }
     });
   }
